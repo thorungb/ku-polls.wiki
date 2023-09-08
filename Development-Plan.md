@@ -45,9 +45,9 @@ At the start of each iteration, the project plans and project requirements are r
 
 ## Technology and Tools
 
-- Python programming language to implement the application.
-- Django web framework.
-- Github for source code repository, issue tracking, and automatic testing.
-- Github Wiki for project documents.
-- Github Project for backlog, task planning, and task boards iteration work management.
+- `Python` programming language to implement the application.
+- `Django` web framework.
+- `Github` for source code repository, issue tracking, and automatic testing.
+- `Github Wiki` for project documents.
+- `Github Project` for backlog, task planning, and task boards iteration work management.
 - `PyCharm` for coding.
