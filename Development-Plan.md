@@ -42,6 +42,9 @@ At the start of each iteration, the project plans and project requirements are r
 | :-: | - |
 | 1 | Application displays a list of active polls and allows voting on each poll. |
 | | Application shows total "votes" for each choice in a poll. The results are persistent across restarts. |
+| 2 | Application displays a list of active polls and allows voting on each poll. |
+| | Enhance navigation between pages to improve the overall user experience. |
+| | Enhance navigation between pages to improve the overall user experience. |
 
 ## Technology and Tools
 
