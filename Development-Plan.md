@@ -42,9 +42,12 @@ At the start of each iteration, the project plans and project requirements are r
 | :-: | - |
 | 1 | Application displays a list of active polls and allows voting on each poll. |
 | | Application shows total "votes" for each choice in a poll. The results are persistent across restarts. |
-| 2 | Application displays a list of active polls and allows voting on each poll. |
-| | Enhance navigation between pages to improve the overall user experience. |
-| | Enhance navigation between pages to improve the overall user experience. |
+| 2 | Application is added a feature that allows setting expiration dates for polls. |
+| | Enhance navigation between pages. |
+| | Implement the ability to view poll results without casting a vote. |
+| | Improve the appearance of web pages. |
+| | Externalize sensitive configuration data. |
+| | Automate unit tests within the GitHub workflow. |
 
 ## Technology and Tools
 
