@@ -13,8 +13,12 @@ The goal of this iteration is to enhance the work done in the previous iteration
 7. Automate unit tests on GitHub.
 
 ## Milestone
-
-
+1. The application has added a feature that allows setting expiration dates for polls.
+2. Enhance navigation between pages.
+3. Implement the ability to view poll results without casting a vote.
+4. Improve the appearance of web pages.
+5. Externalize sensitive configuration data.
+6. Automate unit tests within the GitHub workflow.
 
 ## Tasks
 
