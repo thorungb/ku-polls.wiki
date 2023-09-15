@@ -5,4 +5,5 @@ KU Polls Project documents.
 * [[Development Plan]]
 * [[Iteration 1 Plan]]
 * [[Iteration 2 Plan]]
+* [[Iteration 3 Plan]]
 * [Project Board](https://github.com/users/thorungb/projects/6/views/1)
