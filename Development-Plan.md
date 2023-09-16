@@ -48,6 +48,12 @@ At the start of each iteration, the project plans and project requirements are r
 | | Improve the appearance of web pages. |
 | | Externalize sensitive configuration data. |
 | | Automate unit tests within the GitHub workflow. |
+| 3 | Develop a functional authentication system that enables users to log in and log out. |
+| | Visitors should be able to view the poll index and results pages without the need for authentication. |
+| | Ensure that only authenticated users can vote, and that they are limited to one vote per poll. |
+| | Implement the ability for users to edit their vote choice as long as the poll is still open. |
+| | Display a visual confirmation message to users after they successfully submit their vote. |
+| | Add login and logout links in a common location on all pages, such as the navigation bar. |
 
 ## Technology and Tools
 
