@@ -54,6 +54,12 @@ At the start of each iteration, the project plans and project requirements are r
 | | Implement the ability for users to edit their vote choice as long as the poll is still open. |
 | | Display a visual confirmation message to users after they successfully submit their vote. |
 | | Add login and logout links in a common location on all pages, such as the navigation bar. |
+| 4 | Users can easily and intuitively view all published polls on the web app. |
+| | Comprehensive installation and usage guides have been created and are available for users. |
+| | The codebase has undergone thorough review and cleanup, adhering to coding standards. |
+| | Data fixtures for provided users and polls are in place, aiding in testing and development processes. |
+| | Display a visual confirmation message to users after they successfully submit their vote. |
+| | A release with version 1.0.0 is available on GitHub, signaling the project's readiness for broader use. |
 
 ## Technology and Tools
 
